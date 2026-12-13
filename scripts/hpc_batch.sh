@@ -7,6 +7,8 @@
 #SBATCH --time=00:20:00
 #SBATCH --output=math589-final-%j.log
 set -euo pipefail
+module load python/3.11/3.11.4
+source .venv/bin/activate
 # Submit from the repository root. Supply your allocation/partition at submission
 # if your cluster requires them: sbatch --account=YOUR_ALLOCATION scripts/hpc_batch.sh
 # Activate your prepared Python environment before sbatch; do not install in the job.
